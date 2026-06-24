@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+index.backup.json
+.session.json
+.insta_session.json
+.error.log
+tmplngrjunt/
+.cache/
+.error.log
+index.json
